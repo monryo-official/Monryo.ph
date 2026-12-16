@@ -6,7 +6,9 @@ https://monryo-official.github.io/Monryo.ph/
 ___----___wanna create a website too?___----___
 
 Step-by-Step Tutorial: Website Design Using Mobirise and GitHub Pages
+
 Part 1. Designing with Mobirise
+
 Step 1. Install Mobirise
 
 Visit the Mobirise Official Website and download and install the application.
@@ -26,7 +28,9 @@ Modify the colors, fonts, images, and layouts to achieve your desired website ap
 Step 5. Export Website Files
 
 Preview your website and export the completed project files into a folder on your computer.
+
 Part 2. Hosting with GitHub Pages
+
 Step 6. Create a GitHub Account
 
 Visit GitHub and sign in or register for an account.
