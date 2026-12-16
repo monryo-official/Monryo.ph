@@ -3,16 +3,47 @@ Monryo started in 2021-04-27. Please help him to drink a lot more of beers...
 
 https://monryo-official.github.io/Monryo.ph/
 
+___----___wanna create a website too?___----___
 
-From Concept to Creation: Building My Website with Mobirise and GitHub
+Step-by-Step Tutorial: Website Design Using Mobirise and GitHub Pages
+Part 1. Designing with Mobirise
+Step 1. Install Mobirise
 
-In the ever-evolving digital landscape, having a personal website has become more than just a luxury; it's a necessity. Whether you're a freelancer, a small business owner, or someone looking to showcase their skills and portfolio, a website serves as your virtual storefront. In my journey to establish my online presence, I embarked on a quest to create a website that reflected my personality, professionalism, and creativity. Leveraging the power of Mobirise for design and GitHub for hosting, I crafted a platform that embodies who I am and what I offer.
+Visit the Mobirise Official Website and download and install the application.
 
-Designing with Mobirise:
+Step 2. Create a Website Project
 
-My quest began with the search for a user-friendly website builder that offered both versatility and simplicity. Enter Mobirise – a revolutionary tool that empowers users to design stunning websites without any coding knowledge. With its intuitive drag-and-drop interface and an extensive library of pre-designed blocks and templates, Mobirise made the design process a breeze. From selecting the perfect layout to customizing colors and fonts, every aspect of my website was meticulously crafted to reflect my personality and style.
+Launch Mobirise, create a new project, and select a suitable website template.
 
-Hosting on GitHub:
+Step 3. Add Website Blocks
 
-With the design finalized, it was time to take my website from concept to reality. GitHub, renowned for its version control capabilities and hosting services, provided the perfect platform to host my website online. Leveraging GitHub Pages, I could publish my website for free and ensure its accessibility to a global audience. The process was seamless – I simply created a repository, uploaded my website files, and within minutes, my website was live and ready to be discovered by the world.
+Use the drag-and-drop interface to add navigation bars, headers, images, text sections, and footers.
+
+Step 4. Customize the Design
+
+Modify the colors, fonts, images, and layouts to achieve your desired website appearance.
+
+Step 5. Export Website Files
+
+Preview your website and export the completed project files into a folder on your computer.
+Part 2. Hosting with GitHub Pages
+Step 6. Create a GitHub Account
+
+Visit GitHub and sign in or register for an account.
+
+Step 7. Create a Repository
+
+Create a new public repository where your website files will be stored.
+
+Step 8. Upload Website Files
+
+Upload the exported Mobirise files to your repository, ensuring that index.html is in the root directory.
+
+Step 9. Enable GitHub Pages
+
+Go to Settings → Pages, select Deploy from a branch, choose the main branch and / (root) folder, then click Save.
+
+Step 10. Publish and Access Your Website
+
+Wait for deployment to finish, then open the generated GitHub Pages URL to view your live website.
 
